@@ -4,7 +4,7 @@
 
 package:
   name: r-modeest
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: modeest_{{ version }}.tar.gz
@@ -15,7 +15,7 @@ source:
   sha256: e139381d18fcf855f3bc00eda71ebaa4f7caa21dc8243adcc498de71018bbc0a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
